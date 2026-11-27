@@ -10,7 +10,6 @@ con <- dbConnect(
   host = "localhost",
   port = 3306,
   user = "root",
-  password = sys.getenv("localpw"),
+  password = ("Root123@"),
   db = "bilbasen_ola"
 )
-
